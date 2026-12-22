@@ -10,7 +10,6 @@ const APPS = [
     id: 'phonics-speller',
     title: 'Phonics Speller',
     description: "Spelling and phonics practice built around McGuffey's Eclectic Spelling Book lessons.",
-    // TODO: Verify exact GitHub Pages repo slug before pushing to main.
     url: 'https://jmrunkle.github.io/phonics-speller/',
     category: 'Homeschool',
     accentColor: '#d97706', // warm amber / gold
@@ -20,7 +19,6 @@ const APPS = [
     id: 'star-navigator',
     title: 'Star Navigator',
     description: 'Addition and multiplication table mastery with mental math tricks and jump-ahead warp tests.',
-    // TODO: Verify exact GitHub Pages repo slug before pushing to main.
     url: 'https://jmrunkle.github.io/star-navigator/',
     category: 'Homeschool',
     accentColor: '#4f46e5', // deep indigo / starlight blue
@@ -30,7 +28,6 @@ const APPS = [
     id: 'lantern-memory',
     title: 'Lantern Memory',
     description: 'Progressive memory work for prayers and Catechism Q&A with fade peeks and phrase tiles.',
-    // TODO: Verify exact GitHub Pages repo slug before pushing to main.
     url: 'https://jmrunkle.github.io/lantern-memory/',
     category: 'Homeschool',
     accentColor: '#b5485d', // warm lantern plum
@@ -40,8 +37,7 @@ const APPS = [
     id: 'stathmos',
     title: 'Stathmos',
     description: 'Classical and Biblical Greek alphabet practice with audio flashcards and spaced repetition.',
-    // TODO: Verify exact GitHub Pages repo slug before pushing to main.
-    url: 'https://jmrunkle.github.io/stathmos/',
+    url: 'https://jmrunkle.github.io/stathmos-greek/',
     category: 'Languages',
     accentColor: '#0284c7', // Aegean sea blue
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h5.2c-1.8-1.5-3-3.9-3-6.7C6.2 7.8 8.8 4.5 12 4.5s5.8 3.3 5.8 7.8c0 2.8-1.2 5.2-3 6.7H20"/></svg>'
