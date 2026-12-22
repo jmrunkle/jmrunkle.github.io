@@ -34,8 +34,8 @@ const APPS = [
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 4h5"/><path d="M12 2v2"/><path d="M8 7h8l1.2 10.5a2 2 0 0 1-2 2.2H8.8a2 2 0 0 1-2-2.2L8 7Z"/><path d="M9 7V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M12 11.2c1.1 1.3 1.6 2.1 1.6 3a1.6 1.6 0 0 1-3.2 0c0-.9.5-1.7 1.6-3Z"/></svg>'
   },
   {
-    id: 'stathmos',
-    title: 'Stathmos',
+    id: 'stathmos-greek',
+    title: 'Stathmos Greek',
     description: 'Classical and Biblical Greek alphabet practice with audio flashcards and spaced repetition.',
     url: 'https://jmrunkle.github.io/stathmos-greek/',
     category: 'Languages',
