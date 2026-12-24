@@ -50,6 +50,15 @@ const APPS = [
     category: 'Languages',
     accentColor: '#0284c7', // Aegean sea blue
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h5.2c-1.8-1.5-3-3.9-3-6.7C6.2 7.8 8.8 4.5 12 4.5s5.8 3.3 5.8 7.8c0 2.8-1.2 5.2-3 6.7H20"/></svg>'
+  },
+  {
+    id: 'via-romana',
+    title: 'Via Romana',
+    description: "Classical Latin vocabulary journey from John Ray's Nomenclator Classicus with spaced repetition, English derivatives, and form builders.",
+    url: 'https://jmrunkle.github.io/via-romana/',
+    category: 'Languages',
+    accentColor: '#8c2323', // Imperial crimson
+    icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12"/><path d="M6 7h12"/><path d="M6 3.5a1.75 1.75 0 0 0 0 3.5"/><path d="M18 3.5a1.75 1.75 0 0 1 0 3.5"/><path d="M8.5 7v10"/><path d="M12 7v10"/><path d="M15.5 7v10"/><path d="M6.5 17h11"/><path d="M4.5 20.5h15"/></svg>'
   }
 ];
 
