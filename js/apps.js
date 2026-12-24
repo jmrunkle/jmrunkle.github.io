@@ -16,6 +16,15 @@ const APPS = [
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C5 4 8.5 4.2 12 6.5c3.5-2.3 7-2.5 10-1v13c-3-1.5-6.5-1.3-10 1-3.5-2.3-7-2.5-10-1v-13Z"/><path d="M12 6.5v13"/></svg>'
   },
   {
+    id: 'sound-sprout',
+    title: 'Sound Sprout',
+    description: 'Zero-text, audio-first letter sounds and CVC word blending garden for toddlers and pre-readers.',
+    url: 'https://jmrunkle.github.io/sound-sprout/',
+    category: 'Homeschool',
+    accentColor: '#43a047', // sunlit sprout green
+    icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8Z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2Z"/></svg>'
+  },
+  {
     id: 'star-navigator',
     title: 'Star Navigator',
     description: 'Addition and multiplication table mastery with mental math tricks and jump-ahead warp tests.',
