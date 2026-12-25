@@ -52,6 +52,15 @@ const APPS = [
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 19.5 5.5v6c0 4.6-3.1 8.4-7.5 10-4.4-1.6-7.5-5.4-7.5-10v-6L12 2.5Z"/><path d="M12 7.2v9.6"/><path d="M9.5 13.8h5"/></svg>'
   },
   {
+    id: 'fable-grove',
+    title: 'Fable Grove',
+    description: "Explore 399 of Aesop's Fables with audio narrations, expositions, hide-and-reveal morals, and comprehension quizzes.",
+    url: 'https://jmrunkle.github.io/fable-grove/',
+    category: 'Homeschool',
+    accentColor: '#4A6B53', // classic woodland moss green
+    icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c1.6 0 2.3 1.7 2.3 3 1.2-.4 2.6.3 2.8 1.6.1 1.1-.4 1.9-1.2 2.4 1.2.3 2 1.6 1.6 3-.4 1.2-1.5 1.7-2.6 1.6.8.6 1.2 1.7.6 2.8-.6 1.1-1.9 1.5-3.2 1.2h-.6c-1.3.3-2.6-.1-3.2-1.2-.6-1.1-.2-2.2.6-2.8-1.1.1-2.2-.4-2.6-1.6-.4-1.4.4-2.7 1.6-3-.8-.5-1.3-1.3-1.2-2.4.2-1.3 1.6-2 2.8-1.6 0-1.3.7-3 2.3-3Z"/><path d="M12 7.5v14"/><path d="M12 11.5l2.5-1.8"/><path d="M12 14.5l-2.5-1.8"/></svg>'
+  },
+  {
     id: 'stathmos-greek',
     title: 'Stathmos Greek',
     description: 'Classical and Biblical Greek alphabet practice with audio flashcards and spaced repetition.',
