@@ -2,8 +2,22 @@
  * App Registry — jmrunkle.github.io
  *
  * To add a new app to the Learning Hub, append a new object to the APPS array below.
- * New categories automatically appear as filter pills and grouped sections.
+ * CATEGORIES defines the canonical Classical Liberal Arts Academy (CLAA) display order;
+ * categories appear automatically as filter pills and sections once they have at least one app.
  */
+
+const CATEGORIES = [
+  'English Language Arts',
+  'Mathematics',
+  'Foreign Language Arts',
+  'Social Studies',
+  'Science',
+  'Trivium',
+  'Quadrivium',
+  'Philosophy',
+  'Theology',
+  'General'
+];
 
 const APPS = [
   {
@@ -11,7 +25,7 @@ const APPS = [
     title: 'Phonics Speller',
     description: "Spelling and phonics practice built around McGuffey's Eclectic Spelling Book lessons.",
     url: 'https://jmrunkle.github.io/phonics-speller/',
-    category: 'Homeschool',
+    category: 'English Language Arts',
     accentColor: '#d97706', // warm amber / gold
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5C5 4 8.5 4.2 12 6.5c3.5-2.3 7-2.5 10-1v13c-3-1.5-6.5-1.3-10 1-3.5-2.3-7-2.5-10-1v-13Z"/><path d="M12 6.5v13"/></svg>'
   },
@@ -20,7 +34,7 @@ const APPS = [
     title: 'Sound Sprout',
     description: 'Zero-text, audio-first letter sounds and CVC word blending garden for toddlers and pre-readers.',
     url: 'https://jmrunkle.github.io/sound-sprout/',
-    category: 'Homeschool',
+    category: 'English Language Arts',
     accentColor: '#43a047', // sunlit sprout green
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8Z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2Z"/></svg>'
   },
@@ -29,7 +43,7 @@ const APPS = [
     title: 'Star Navigator',
     description: 'Addition and multiplication table mastery with mental math tricks and jump-ahead warp tests.',
     url: 'https://jmrunkle.github.io/star-navigator/',
-    category: 'Homeschool',
+    category: 'Mathematics',
     accentColor: '#4f46e5', // deep indigo / starlight blue
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 14.6 9.4 21.5 12l-6.9 2.6L12 21.5l-2.6-6.9L2.5 12l6.9-2.6L12 2.5Z"/><circle cx="19" cy="5" r="1" fill="currentColor" stroke="none"/></svg>'
   },
@@ -38,7 +52,7 @@ const APPS = [
     title: 'Lantern Memory',
     description: 'Progressive memory work for prayers and Catechism Q&A with fade peeks and phrase tiles.',
     url: 'https://jmrunkle.github.io/lantern-memory/',
-    category: 'Homeschool',
+    category: 'General',
     accentColor: '#b5485d', // warm lantern plum
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 4h5"/><path d="M12 2v2"/><path d="M8 7h8l1.2 10.5a2 2 0 0 1-2 2.2H8.8a2 2 0 0 1-2-2.2L8 7Z"/><path d="M9 7V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M12 11.2c1.1 1.3 1.6 2.1 1.6 3a1.6 1.6 0 0 1-3.2 0c0-.9.5-1.7 1.6-3Z"/></svg>'
   },
@@ -47,7 +61,7 @@ const APPS = [
     title: 'Grammar Quest',
     description: 'Medieval quest to master all eight parts of speech through sorting, sentence tagging, and full-sentence dissection.',
     url: 'https://jmrunkle.github.io/grammar-quest/',
-    category: 'Homeschool',
+    category: 'English Language Arts',
     accentColor: '#2e6f40', // medieval forest green
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 19.5 5.5v6c0 4.6-3.1 8.4-7.5 10-4.4-1.6-7.5-5.4-7.5-10v-6L12 2.5Z"/><path d="M12 7.2v9.6"/><path d="M9.5 13.8h5"/></svg>'
   },
@@ -56,7 +70,7 @@ const APPS = [
     title: 'Fable Grove',
     description: "Explore 399 of Aesop's Fables with audio narrations, expositions, hide-and-reveal morals, and comprehension quizzes.",
     url: 'https://jmrunkle.github.io/fable-grove/',
-    category: 'Homeschool',
+    category: 'Philosophy',
     accentColor: '#4A6B53', // classic woodland moss green
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c1.6 0 2.3 1.7 2.3 3 1.2-.4 2.6.3 2.8 1.6.1 1.1-.4 1.9-1.2 2.4 1.2.3 2 1.6 1.6 3-.4 1.2-1.5 1.7-2.6 1.6.8.6 1.2 1.7.6 2.8-.6 1.1-1.9 1.5-3.2 1.2h-.6c-1.3.3-2.6-.1-3.2-1.2-.6-1.1-.2-2.2.6-2.8-1.1.1-2.2-.4-2.6-1.6-.4-1.4.4-2.7 1.6-3-.8-.5-1.3-1.3-1.2-2.4.2-1.3 1.6-2 2.8-1.6 0-1.3.7-3 2.3-3Z"/><path d="M12 7.5v14"/><path d="M12 11.5l2.5-1.8"/><path d="M12 14.5l-2.5-1.8"/></svg>'
   },
@@ -65,7 +79,7 @@ const APPS = [
     title: 'Stathmos Greek',
     description: 'Classical and Biblical Greek alphabet practice with audio flashcards and spaced repetition.',
     url: 'https://jmrunkle.github.io/stathmos-greek/',
-    category: 'Languages',
+    category: 'Foreign Language Arts',
     accentColor: '#0284c7', // Aegean sea blue
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h5.2c-1.8-1.5-3-3.9-3-6.7C6.2 7.8 8.8 4.5 12 4.5s5.8 3.3 5.8 7.8c0 2.8-1.2 5.2-3 6.7H20"/></svg>'
   },
@@ -74,7 +88,7 @@ const APPS = [
     title: 'Via Romana',
     description: "Classical Latin vocabulary journey from John Ray's Nomenclator Classicus with spaced repetition, English derivatives, and form builders.",
     url: 'https://jmrunkle.github.io/via-romana/',
-    category: 'Languages',
+    category: 'Foreign Language Arts',
     accentColor: '#8c2323', // Imperial crimson
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12"/><path d="M6 7h12"/><path d="M6 3.5a1.75 1.75 0 0 0 0 3.5"/><path d="M18 3.5a1.75 1.75 0 0 1 0 3.5"/><path d="M8.5 7v10"/><path d="M12 7v10"/><path d="M15.5 7v10"/><path d="M6.5 17h11"/><path d="M4.5 20.5h15"/></svg>'
   }
@@ -92,8 +106,9 @@ const APPS = [
     return;
   }
 
-  // Collect unique categories in the order they appear in APPS.
-  const categories = [];
+  // Collect populated categories in canonical CLAA order, then append any extras.
+  const usedCategories = new Set(APPS.map((app) => app.category));
+  const categories = CATEGORIES.filter((category) => usedCategories.has(category));
   for (const app of APPS) {
     if (!categories.includes(app.category)) {
       categories.push(app.category);
